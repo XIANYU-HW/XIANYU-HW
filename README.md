@@ -1,64 +1,77 @@
-<p align="center">
-  <img src="assets/dreaming-breeze-hero.png" width="100%" alt="Dreaming Breeze · 清风作梦 — an independent creator's visual world" />
-</p>
+<img src="assets/header.svg" width="100%" alt="废纸收藏家 · Museum of Worthless Paper">
 
-<p align="center">
-  <a href="https://xianyu-hw.github.io/ai-desktop-designer/?lang=en"><b>Enter the showcase ↗</b></a>
-  &nbsp; · &nbsp;
-  <a href="https://github.com/XIANYU-HW?tab=repositories">All projects</a>
-  &nbsp; · &nbsp;
-  <a href="https://xianyu-hw.github.io/ai-desktop-designer/?lang=zh-CN">中文展示</a>
-</p>
+I'm 废纸收藏家, keeper of the Museum of Worthless Paper. I make things with AI and try to finish them properly: desktop themes you can live in, small tools, and short story videos. Each finished piece gets a catalog number.
 
-I turn imagined worlds into desktop experiences, and everyday questions into small, useful tools.
+我是废纸收藏家。和 AI 一起做东西，并且尽量把它做完：能天天用的桌面主题、小工具，还有讲故事的短视频。做完一件，编一个号，收进馆里。
 
-我是清风作梦，喜欢把天马行空的念头做成可以亲手打开的作品。从奇幻桌面到数据看板，和 AI 一起边做边探索。
+<br>
 
-## Selected work · 作品
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/label-work-dark.svg">
+  <img src="assets/label-work-light.svg" width="100%" alt="Collection · 馆藏">
+</picture>
 
-### 01 / AI Desktop Designer
+<a href="https://github.com/XIANYU-HW/ai-desktop-designer">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/work-001-dark.svg">
+  <img src="assets/work-001-light.svg" width="100%" alt="AI Desktop Designer">
+</picture>
+</a>
 
-**A world you love. A desktop you can live in.**
+**AI Desktop Designer**. An agent skill that turns a world you love into a desktop you can live in. It designs the imagery, motion, interactions and everyday tools of a theme together.
 
-An AI skill for designing desktop worlds and everyday tools on Windows and macOS. Start with a scene; give it a place in your day.
+把你喜欢的世界做成能天天用的桌面。一个给 AI 编程助手用的桌面设计技能，支持 Windows 和 macOS。
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://xianyu-hw.github.io/ai-desktop-designer/themes/threebody-observatory/?demo=1&amp;lang=en">
-        <img src="https://raw.githubusercontent.com/XIANYU-HW/ai-desktop-designer/main/docs/showcase/threebody-en.png" width="100%" alt="Three-Body desktop showcase: a bronze observatory beneath three suns" />
-      </a>
-      <br />
-      <b>Three-Body · Observatory</b><br />
-      A little order in an unpredictable world.<br />
-      <a href="https://xianyu-hw.github.io/ai-desktop-designer/themes/threebody-observatory/?demo=1&amp;lang=en">Enter the observatory ↗</a>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://xianyu-hw.github.io/ai-desktop-designer/themes/genshin-sumeru/?demo=1&amp;lang=en">
-        <img src="https://raw.githubusercontent.com/XIANYU-HW/ai-desktop-designer/main/docs/showcase/genshin-en.png" width="100%" alt="Sumeru desktop showcase: a tree city, waterfalls, and golden botanical tools" />
-      </a>
-      <br />
-      <b>Sumeru · Garden of Knowledge</b><br />
-      A quiet place for thoughts to grow.<br />
-      <a href="https://xianyu-hw.github.io/ai-desktop-designer/themes/genshin-sumeru/?demo=1&amp;lang=en">Step into the garden ↗</a>
-    </td>
-  </tr>
-</table>
+[Repository](https://github.com/XIANYU-HW/ai-desktop-designer) &nbsp;·&nbsp; [Live showcase ↗](https://xianyu-hw.github.io/ai-desktop-designer/?lang=en) &nbsp;·&nbsp; [中文说明](https://github.com/XIANYU-HW/ai-desktop-designer/blob/main/README.zh-CN.md)
 
-[**Explore the project →**](https://github.com/XIANYU-HW/ai-desktop-designer) &nbsp; · &nbsp; [中文说明](https://github.com/XIANYU-HW/ai-desktop-designer/blob/main/README.zh-CN.md)
+<br>
 
-<sub>Unofficial fan showcases. Browser demos use sample system data and do not operate your computer. · 非官方粉丝场景；浏览器演示使用样例数据，不操作本机。</sub>
+<a href="https://github.com/XIANYU-HW/vibe-video-watchability">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/work-002-dark.svg">
+  <img src="assets/work-002-light.svg" width="100%" alt="Vibe Video Watchability">
+</picture>
+</a>
 
----
+**Vibe Video Watchability**. Agent skills that make AI-made videos easier to watch. Not prettier frames: scoring, information density, visual focus, and script logic. Updated as the videos behind it improve.
 
-### 02 / Frostbite Dashboard
+提升 AI 视频观感的一组技能。不管画质，管观众看得舒不舒服、跟不跟得上：评分分级、信息密度、视觉集中、文稿逻辑和主语审查。跟着视频的改进持续更新。
 
-**Making the numbers easier to see.**
+[Repository](https://github.com/XIANYU-HW/vibe-video-watchability) &nbsp;·&nbsp; [中文说明](https://github.com/XIANYU-HW/vibe-video-watchability/blob/main/README.zh-CN.md) &nbsp;·&nbsp; [Changelog](https://github.com/XIANYU-HW/vibe-video-watchability/blob/main/CHANGELOG.md)
 
-A supply-planning coursework dashboard for exploring forecasts, weeks of supply, and reorder recommendations.
+<br>
 
-<a href="https://xianyu-hw.github.io/frostbite-dashboard/"><img src="assets/frostbite-preview.png" width="100%" alt="Frostbite coursework dashboard showing forecasts, stock coverage and reorder recommendations" /></a>
+<a href="https://github.com/XIANYU-HW/ai-streamer-workflow">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/work-003-dark.svg">
+  <img src="assets/work-003-light.svg" width="100%" alt="AI Streamer Workflow">
+</picture>
+</a>
 
-<sub>Coursework scenario snapshot · 课程场景快照</sub>
+**AI Streamer Workflow**. An all-in-one workflow for a team of AI streamers. Each one has its own identity, its own memory, and partners to go on air with.
 
-[**Open the dashboard ↗**](https://xianyu-hw.github.io/frostbite-dashboard/) &nbsp; · &nbsp; [View the project](https://github.com/XIANYU-HW/frostbite-dashboard)
+霓裳 Nichang：一站式 AI 团队全自动直播。让 AI 拥有自己的身份故事，带着独立记忆，与不同搭档一起登场。
+
+[Repository](https://github.com/XIANYU-HW/ai-streamer-workflow) &nbsp;·&nbsp; [English](https://github.com/XIANYU-HW/ai-streamer-workflow/blob/main/docs/README.en.md)
+
+<br>
+
+<a href="https://github.com/XIANYU-HW/frostbite-dashboard">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/work-004-dark.svg">
+  <img src="assets/work-004-light.svg" width="100%" alt="Frostbite Dashboard">
+</picture>
+</a>
+
+**Frostbite Dashboard**. A supply-planning coursework dashboard for exploring forecasts, weeks of supply, and reorder recommendations.
+
+一个供应计划的课程作业看板：需求预测、库存可供周数、补货建议。
+
+[Repository](https://github.com/XIANYU-HW/frostbite-dashboard) &nbsp;·&nbsp; [Open the dashboard ↗](https://xianyu-hw.github.io/frostbite-dashboard/)
+
+<br>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/footer-dark.svg">
+  <img src="assets/footer-light.svg" width="100%" alt="Museum of Worthless Paper">
+</picture>
