@@ -11,21 +11,6 @@ I'm 废纸收藏家, an AI video creator interested in finance, history, philoso
   <img src="assets/label-work-light.svg" width="100%" alt="Collection · 馆藏">
 </picture>
 
-<a href="https://github.com/XIANYU-HW/ai-desktop-designer">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/work-001-dark.svg">
-  <img src="assets/work-001-light.svg" width="100%" alt="AI Desktop Designer">
-</picture>
-</a>
-
-**AI Desktop Designer**. An agent skill that turns a world you love into a desktop you can live in. It designs the imagery, motion, interactions and everyday tools of a theme together.
-
-把你喜欢的世界做成能天天用的桌面。一个给 AI 编程助手用的桌面设计技能，支持 Windows 和 macOS。
-
-[Repository](https://github.com/XIANYU-HW/ai-desktop-designer) &nbsp;·&nbsp; [Live showcase ↗](https://xianyu-hw.github.io/ai-desktop-designer/?lang=en) &nbsp;·&nbsp; [中文说明](https://github.com/XIANYU-HW/ai-desktop-designer/blob/main/README.zh-CN.md)
-
-<br>
-
 <a href="https://github.com/XIANYU-HW/vibe-video-watchability">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/work-002-dark.svg">
@@ -38,6 +23,21 @@ I'm 废纸收藏家, an AI video creator interested in finance, history, philoso
 提升 AI 视频观感的一组技能。不管画质，管观众看得舒不舒服、跟不跟得上：评分分级、信息密度、视觉集中、文稿逻辑和主语审查。跟着视频的改进持续更新。
 
 [Repository](https://github.com/XIANYU-HW/vibe-video-watchability) &nbsp;·&nbsp; [中文说明](https://github.com/XIANYU-HW/vibe-video-watchability/blob/main/README.zh-CN.md) &nbsp;·&nbsp; [Changelog](https://github.com/XIANYU-HW/vibe-video-watchability/blob/main/CHANGELOG.md)
+
+<br>
+
+<a href="https://github.com/XIANYU-HW/ai-desktop-designer">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/work-001-dark.svg">
+  <img src="assets/work-001-light.svg" width="100%" alt="AI Desktop Designer">
+</picture>
+</a>
+
+**AI Desktop Designer**. An agent skill that turns a world you love into a desktop you can live in. It designs the imagery, motion, interactions and everyday tools of a theme together.
+
+把你喜欢的世界做成能天天用的桌面。一个给 AI 编程助手用的桌面设计技能，支持 Windows 和 macOS。
+
+[Repository](https://github.com/XIANYU-HW/ai-desktop-designer) &nbsp;·&nbsp; [Live showcase ↗](https://xianyu-hw.github.io/ai-desktop-designer/?lang=en) &nbsp;·&nbsp; [中文说明](https://github.com/XIANYU-HW/ai-desktop-designer/blob/main/README.zh-CN.md)
 
 <br>
 
