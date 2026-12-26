@@ -1,8 +1,8 @@
 <img src="assets/header.svg" width="100%" alt="废纸收藏家 · Museum of Worthless Paper">
 
-I'm 废纸收藏家, keeper of the Museum of Worthless Paper. I make things with AI and try to finish them properly: desktop themes you can live in, small tools, and short story videos. Each finished piece gets a catalog number.
+I'm 废纸收藏家, an AI video creator interested in finance, history, philosophy and AI. I use AI to explore everyday ideas and tackle problems I encounter at work, making practical AI plugins along the way. I'm also on Douyin, Xiaohongshu and Bilibili under the same name.
 
-我是废纸收藏家。和 AI 一起做东西，并且尽量把它做完：能天天用的桌面主题、小工具，还有讲故事的短视频。做完一件，编一个号，收进馆里。
+我是废纸收藏家，一名 AI 视频作者。平时喜欢金融、历史、哲学，也对 AI 本身感兴趣。我把日常的想法和工作中遇到的问题作为起点，用 AI 尝试解决问题，也做一些实用的 AI 插件。抖音、小红书、B站同名。
 
 <br>
 
