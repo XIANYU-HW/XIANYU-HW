@@ -13,7 +13,7 @@ I'm 废纸收藏家, an AI video creator interested in finance, history, philoso
 
 ## [Vibe Video Framework](https://github.com/XIANYU-HW/vibe-video-framework)
 
-让 Claude 用代码从头做出一部讲故事的短片：画面、人和手、字幕、配乐音效。
+让 AI 用代码从头做出一部讲故事的短片：画面、人和手、字幕、配乐音效。
 
 An Agent Skill that makes story shorts entirely from code.
 
