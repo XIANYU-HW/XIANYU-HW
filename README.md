@@ -11,13 +11,20 @@ I'm 废纸收藏家, an AI video creator interested in finance, history, philoso
   <img src="assets/label-work-light.svg" width="100%" alt="Collection · 馆藏">
 </picture>
 
-## [Vibe Video Framework](https://github.com/XIANYU-HW/vibe-video-framework)
+<a href="https://github.com/XIANYU-HW/vibe-video-framework">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/work-005-dark.svg">
+  <img src="assets/work-005-light.svg" width="100%" alt="Vibe Video Framework">
+</picture>
+</a>
+
+**Vibe Video Framework**. An Agent Skill that makes story shorts entirely from code.
 
 让 AI 用代码从头做出一部讲故事的短片：画面、人和手、字幕、配乐音效。
 
-An Agent Skill that makes story shorts entirely from code.
+[Repository](https://github.com/XIANYU-HW/vibe-video-framework) &nbsp;·&nbsp; [中文说明](https://github.com/XIANYU-HW/vibe-video-framework/blob/main/README.zh-CN.md) &nbsp;·&nbsp; [Changelog](https://github.com/XIANYU-HW/vibe-video-framework/blob/main/CHANGELOG.md)
 
----
+<br>
 
 <a href="https://github.com/XIANYU-HW/vibe-video-watchability">
 <picture>
