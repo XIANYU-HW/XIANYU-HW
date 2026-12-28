@@ -1,3 +1,11 @@
+## [Vibe Video Framework](https://github.com/XIANYU-HW/vibe-video-framework)
+
+让 Claude 用代码从头做出一部讲故事的短片：画面、人和手、字幕、配乐音效。
+
+An Agent Skill that makes story shorts entirely from code.
+
+---
+
 <img src="assets/header.svg" width="100%" alt="废纸收藏家 · Museum of Worthless Paper">
 
 I'm 废纸收藏家, an AI video creator interested in finance, history, philosophy and AI. I use AI to explore everyday ideas and tackle problems I encounter at work, making practical AI plugins along the way. I'm also on Douyin, Xiaohongshu and Bilibili under the same name.
