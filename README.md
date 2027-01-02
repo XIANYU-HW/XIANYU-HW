@@ -41,6 +41,21 @@ I'm 废纸收藏家, an AI video creator interested in finance, history, philoso
 
 <br>
 
+<a href="https://github.com/XIANYU-HW/vibe-video-dashboard">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/work-006-dark.svg">
+  <img src="assets/work-006-light.svg" width="100%" alt="Vibe Video Dashboard">
+</picture>
+</a>
+
+**Vibe Video Dashboard**. An Agent Skill that keeps a traffic dashboard for your own channel: how each post did against your own usual, the second at which people leave, and whether the one thing you are testing helps.
+
+给自己账号用的流量看板。把后台导出的作品表丢给 AI，就看得到每一条是平常的几倍、人是在第几秒走的、正在试的那一样有没有用。
+
+[Repository](https://github.com/XIANYU-HW/vibe-video-dashboard) &nbsp;·&nbsp; [中文说明](https://github.com/XIANYU-HW/vibe-video-dashboard/blob/main/README.zh-CN.md) &nbsp;·&nbsp; [Changelog](https://github.com/XIANYU-HW/vibe-video-dashboard/blob/main/CHANGELOG.md)
+
+<br>
+
 <a href="https://github.com/XIANYU-HW/ai-desktop-designer">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/work-001-dark.svg">
